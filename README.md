@@ -14,7 +14,7 @@ This repository contains a series of lab cases designed to develop my skills in 
 
 **Tools:** VMs; `ipconfig` and `ping` commands (Windows), `ifconfig` and `ping` commands (Linux).
 
-#The following configurations were applied to the Server machine.
+# The following configurations were applied to the Server machine.
 
 <img src="https://github.com/user-attachments/assets/dec325ab-47b4-4afb-8888-3e632cacc104" width="400">
 
